@@ -1,0 +1,47 @@
+.grid {
+  display: grid;
+  gap: var(--space-4);
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+}
+
+.card {
+  composes: card from "../../styles/shared.module.css";
+  flex: 1;
+  padding: var(--space-5);
+}
+
+.icon {
+  width: 2.5rem;
+}
+
+.title {
+  margin-top: var(--space-4);
+  font-size: var(--font-size-h3);
+}
+
+.description {
+  margin-top: var(--space-3);
+  color: var(--color-muted);
+  font-size: 0.9375rem;
+}
+
+/* 640–1023px: two columns; the third card wraps naturally to a new row. */
+@media (min-width: 40rem) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* >= 1024px: three service columns. */
+@media (min-width: 64rem) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+}

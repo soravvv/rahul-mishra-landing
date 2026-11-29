@@ -1,0 +1,8 @@
+.link {
+  display: inline-block;
+  border-radius: var(--radius-sm);
+}
+
+.image {
+  width: clamp(11rem, 40vw, 13.25rem);
+}

@@ -1,0 +1,64 @@
+/* Reusable building blocks composed by component modules. */
+.section {
+  padding-block: var(--space-7);
+}
+
+.eyebrow {
+  margin-bottom: var(--space-3);
+  color: var(--color-teal);
+  font-size: var(--font-size-eyebrow);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.heading {
+  font-size: var(--font-size-h2);
+}
+
+.lead {
+  margin-top: var(--space-3);
+  color: var(--color-muted);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--control-height);
+  padding: var(--space-3) var(--space-5);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.buttonPrimary {
+  composes: button;
+  background: var(--color-teal);
+  color: var(--color-white);
+}
+
+.buttonPrimary:hover {
+  background: var(--color-teal-dark);
+}
+
+.buttonSecondary {
+  composes: button;
+  border-color: var(--color-border);
+  background: var(--color-white);
+  color: var(--color-teal);
+}
+
+.buttonSecondary:hover {
+  border-color: var(--color-teal);
+}
+
+.card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+}

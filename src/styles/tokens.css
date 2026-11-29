@@ -1,0 +1,40 @@
+/* Design tokens from TECHNICAL_SPEC.txt. Every colour in the UI comes from here. */
+:root {
+  --color-navy: #17324f;
+  --color-teal: #197d86;
+  --color-teal-dark: #136269;
+  --color-muted: #5a6c7d;
+  --color-pale: #e4f0f0;
+  --color-canvas: #f6f8fb;
+  --color-white: #fff;
+  --color-gold: #f1b35c;
+  --color-border: #d8e2ea;
+  --color-error: #b42318;
+
+  --font-sans: Arial, "Helvetica Neue", Helvetica, system-ui, sans-serif;
+
+  /* 16px → 18px body, 38px → 54px h1, 28px → 35px h2 between 375px and 1440px. */
+  --font-size-body: clamp(1rem, 0.956rem + 0.188vw, 1.125rem);
+  --font-size-h1: clamp(2.375rem, 2.023rem + 1.502vw, 3.375rem);
+  --font-size-h2: clamp(1.75rem, 1.596rem + 0.657vw, 2.1875rem);
+  --font-size-h3: 1.375rem;
+  --font-size-small: 0.875rem;
+  --font-size-eyebrow: 0.75rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+
+  --gutter: 1.25rem; /* 20px mobile gutter from the 375 design */
+  --content-max: 70rem; /* 1120px centred content from the 1440 design */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --control-height: 3rem; /* 48px minimum control height */
+  --focus-ring: 3px solid var(--color-gold);
+}

@@ -1,18 +1,31 @@
-import React from 'react';
-import content from './data/pageContent.json';
-import styles from './App.module.css';
+import Header from './components/Header/Header';
+import Hero from './components/Hero/Hero';
+import Services from './components/Services/Services';
+import Approach from './components/Approach/Approach';
+import RegistrationForm from './components/RegistrationForm/RegistrationForm';
+import Footer from './components/Footer/Footer';
+import content from './content/pageContent.json';
 
-// Build the refactored components and form; this is the working source preview.
+const servicesLabel = content.navigation.find((link) => link.href === '#services').label;
+
+/** Page composition. All copy comes from content/pageContent.json. */
 export default function App() {
   return (
-    <main className={styles.sourcePreview}>
-      <img src="/assets/brand_logo.svg" alt="Rahul Mishra Advisory" width="280" height="64" />
-      <h1>Rahul Mishra landing-page starter</h1>
-      <p>Review the legacy code and supplied design references before implementing the React page.</p>
-      <details>
-        <summary>Provided service copy</summary>
-        <ul>{content.services.map((service) => <li key={service.id}><strong>{service.title}</strong>: {service.description}</li>)}</ul>
-      </details>
-    </main>
+    <>
+      <a className="skip-link" href="#main">Skip to main content</a>
+      <Header brand={content.brand} links={content.navigation} />
+      <main id="main" tabIndex={-1}>
+        <Hero hero={content.hero} />
+        <Services
+          label={servicesLabel}
+          heading={content.servicesHeading}
+          intro={content.servicesIntro}
+          services={content.services}
+        />
+        <Approach heading={content.approachHeading} steps={content.approach} />
+        <RegistrationForm content={content.registration} />
+      </main>
+      <Footer brand={content.brand} footer={content.footer} />
+    </>
   );
 }

@@ -1,0 +1,65 @@
+.steps {
+  display: grid;
+  gap: var(--space-5);
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+/* Mobile: number badge beside the title, body underneath. */
+.step {
+  display: grid;
+  grid-template-columns: 2.25rem 1fr;
+  column-gap: var(--space-4);
+  align-items: center;
+  counter-increment: step;
+}
+
+.step::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--color-pale);
+  color: var(--color-teal);
+  font-weight: 700;
+}
+
+.title {
+  font-size: 1.25rem;
+}
+
+.body {
+  grid-column: 2;
+  margin-top: var(--space-2);
+  color: var(--color-muted);
+}
+
+@media (min-width: 40rem) {
+  .steps {
+    gap: var(--space-6);
+  }
+}
+
+/* >= 1024px: three columns, badge stacked above the title. */
+@media (min-width: 64rem) {
+  .steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .step {
+    grid-template-columns: 1fr;
+    align-content: start;
+  }
+
+  .step::before {
+    margin-bottom: var(--space-4);
+  }
+
+  .body {
+    grid-column: 1;
+  }
+}
