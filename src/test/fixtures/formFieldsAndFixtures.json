@@ -1,0 +1,54 @@
+{
+  "fields": [
+    {
+      "id": "fullName",
+      "label": "Full name",
+      "type": "text",
+      "required": true,
+      "minimumLength": 2,
+      "maximumLength": 60
+    },
+    {
+      "id": "email",
+      "label": "Business email",
+      "type": "email",
+      "required": true
+    },
+    {
+      "id": "company",
+      "label": "Company",
+      "type": "text",
+      "required": true,
+      "minimumLength": 2,
+      "maximumLength": 80
+    },
+    {
+      "id": "service",
+      "label": "Service area",
+      "type": "select",
+      "required": true,
+      "emptyOption": "Choose a service",
+      "options": [
+        "Process review",
+        "Operations planning",
+        "Team workshops"
+      ]
+    }
+  ],
+  "fixtures": {
+    "valid": {
+      "fullName": "Alex Rao",
+      "email": "alex+review@example.com",
+      "company": "Orion Works",
+      "service": "Process review"
+    },
+    "invalidEmails": [
+      "alex.example.com",
+      "alex@",
+      "alex@example",
+      "alex @example.com"
+    ],
+    "unicodeName": "Zoë Rao",
+    "whitespaceOnly": "   "
+  }
+}
