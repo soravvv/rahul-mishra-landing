@@ -1,0 +1,101 @@
+{
+  "brand": "Rahul Mishra Advisory",
+  "hero": {
+    "eyebrow": "A FOCUSED START FOR YOUR NEXT STEP",
+    "heading": "Make the next step clearer.",
+    "body": "Bring your process questions, planning needs and team priorities into a focused service enquiry.",
+    "primary": {
+      "label": "Register interest",
+      "href": "#register"
+    },
+    "secondary": {
+      "label": "Explore services",
+      "href": "#services"
+    },
+    "image": "/assets/hero_workflow.svg",
+    "imageAlt": "Illustration of a planning board with process checks and a progress chart"
+  },
+  "navigation": [
+    {
+      "label": "Services",
+      "href": "#services"
+    },
+    {
+      "label": "How it works",
+      "href": "#approach"
+    },
+    {
+      "label": "Register interest",
+      "href": "#register"
+    }
+  ],
+  "servicesHeading": "Practical support, clearly organized.",
+  "servicesIntro": "Choose the service area that fits your current priorities.",
+  "services": [
+    {
+      "id": "process",
+      "title": "Process review",
+      "description": "Map your current workflow, surface questions and organize opportunities for improvement.",
+      "icon": "/assets/process.svg"
+    },
+    {
+      "id": "planning",
+      "title": "Operations planning",
+      "description": "Bring priorities, responsibilities and next actions into a clear working plan.",
+      "icon": "/assets/planning.svg"
+    },
+    {
+      "id": "workshop",
+      "title": "Team workshops",
+      "description": "Prepare a focused discussion around shared challenges, decisions and practical next steps.",
+      "icon": "/assets/workshop.svg"
+    }
+  ],
+  "approachHeading": "A clear brief makes room for progress.",
+  "approach": [
+    {
+      "title": "Choose a focus",
+      "body": "Select the service area you want to explore."
+    },
+    {
+      "title": "Add the essentials",
+      "body": "Provide a name, business email and company."
+    },
+    {
+      "title": "Review your details",
+      "body": "Check your entries before taking the next step."
+    }
+  ],
+  "registration": {
+    "heading": "Register your interest.",
+    "intro": "Start with the essential details for your service enquiry.",
+    "button": "Review registration",
+    "clearButton": "Clear form",
+    "note": "Entries are checked on this page only. No request is sent.",
+    "success": "Your details passed the on-page checks. Nothing has been sent."
+  },
+  "footer": {
+    "tagline": "Focused questions. Practical next steps.",
+    "copyright": "© 2026 Rahul Mishra Advisory.",
+    "privacyHeading": "Form handling",
+    "privacyBody": "This interface checks entries locally. It does not transmit or save them. Clearing or closing the page removes the current entries.",
+    "links": [
+      {
+        "label": "Services",
+        "href": "#services"
+      },
+      {
+        "label": "Register interest",
+        "href": "#register"
+      },
+      {
+        "label": "Form handling",
+        "href": "#privacy"
+      },
+      {
+        "label": "Back to top",
+        "href": "#top"
+      }
+    ]
+  }
+}
