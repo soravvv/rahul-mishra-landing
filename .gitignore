@@ -5,3 +5,4 @@ dist/
 measurement-output/
 playwright-report/
 test-results/
+.vercel

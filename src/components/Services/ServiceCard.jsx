@@ -8,7 +8,7 @@ import styles from './Services.module.css';
 export default function ServiceCard({ title, description, icon }) {
   return (
     <article className={styles.card}>
-      <img className={styles.icon} src={icon} alt="" width="64" height="64" loading="lazy" />
+      <img className={styles.icon} src={icon} alt="" width="64" height="64" />
       <h3 className={styles.title}>{title}</h3>
       <p className={styles.description}>{description}</p>
     </article>
